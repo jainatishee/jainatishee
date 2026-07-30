@@ -35,7 +35,7 @@ SQL, then make it visible in something like Power BI or Streamlit.
 
 ## Projects
 
-### RecruitVerse
+### [RecruitVerse](https://github.com/jainatishee/recruitverse)
 
 AI-powered recruitment platform for candidate screening and hiring.
 
