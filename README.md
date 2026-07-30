@@ -74,7 +74,7 @@ A data-analyst-first recommendation system, not an ML demo: movie "moods" (valen
 
 ---
 
-### 📊 [SegmentIQ](https://github.com/jainatishee/SegmentIQ) — Customer Segmentation Intelligence (RFM)
+### 📊 [SegmentIQ](https://github.com/jainatishee/SegmentIQ_Ecommerce-Sales-Dashboard) — Customer Segmentation Intelligence (RFM)
 
 A customer analytics dashboard backed by a real Bronze → Silver → Gold ETL pipeline: raw sales data lands untouched, gets cleaned exactly once in a single reusable module, and only the cleaned layer feeds the RFM segmentation, cohort retention analysis, CLV estimation, and Pareto concentration charts on top.
 
