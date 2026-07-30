@@ -1,12 +1,37 @@
 # Atishee Jain
 
-Data Analyst / Data Engineer. I like turning messy raw data into pipelines
-and dashboards that hold up to a "why should I believe this" question —
-clean the data once, model it in SQL, then make it visible in something
-like Power BI or Streamlit.
+### Data Analyst · Data Engineer
 
-B.Tech, Computer Science & Engineering (2024) · PGCP-BDA (Big Data
-Analytics), CDAC CCAT
+I turn messy raw data into pipelines and dashboards that hold up to a
+"why should I believe this" question — clean the data once, model it in
+SQL, then make it visible in something like Power BI or Streamlit.
+
+---
+
+## About Me
+
+- B.Tech, Computer Science & Engineering (2024)
+- PGCP-BDA (Big Data Analytics) — CDAC CCAT
+- Comfortable across the full path: cleaning and staging data, modeling
+  it in SQL, and presenting it in Power BI, Tableau, or Streamlit
+- Currently going deeper on ETL pipelines, SQL-first analytics, and
+  applying Generative AI to real workflows rather than just experimenting
+
+---
+
+## Skills
+
+| | |
+|---|---|
+| Languages | Python, SQL, Linux |
+| Data Engineering | Apache Spark, Hadoop, ETL pipelines |
+| BI & Visualization | Power BI, Tableau, Matplotlib, Plotly, Streamlit |
+| Cloud | AWS |
+| ML & Analytics | Pandas, NumPy, Scikit-learn, Predictive Modelling |
+| GenAI | Prompt Engineering |
+| Tools | Git, GitHub |
+
+---
 
 ## Projects
 
@@ -48,17 +73,7 @@ weekly trends, category performance.
 
 Tech: Power BI, DAX, SQL
 
-## Skills
-
-| | |
-|---|---|
-| Languages | Python, SQL, Linux |
-| Data Engineering | Apache Spark, Hadoop, ETL pipelines |
-| BI & Visualization | Power BI, Tableau, Matplotlib, Plotly, Streamlit |
-| Cloud | AWS |
-| ML & Analytics | Pandas, NumPy, Scikit-learn, Predictive Modelling |
-| GenAI | Prompt Engineering |
-| Tools | Git, GitHub |
+---
 
 ## Contact
 
