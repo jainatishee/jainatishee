@@ -21,7 +21,7 @@ SQL, then make it visible in something like Power BI or Streamlit.
 
 ## Skills
 
-| | |
+| Area | Tools |
 |---|---|
 | Languages | Python, SQL, Linux |
 | Data Engineering | Apache Spark, Hadoop, ETL pipelines |
@@ -35,19 +35,25 @@ SQL, then make it visible in something like Power BI or Streamlit.
 
 ## Projects
 
-**RecruitVerse** — AI-powered recruitment platform for candidate screening
-and hiring.
+### RecruitVerse
+
+AI-powered recruitment platform for candidate screening and hiring.
+
 - Resume parsing
 - Candidate ranking
 - Job matching
 - Intelligent search
 - Dashboard analytics
 
-Tech: Python, Machine Learning, SQL, Flask
+**Tech:** Python, Machine Learning, SQL, Flask
 
-**[CineMood Analytics](https://github.com/jainatishee/CineMood-Analytics)**
-— an emotion-aware movie recommender built like an analytics project, not
+---
+
+### [CineMood Analytics](https://github.com/jainatishee/CineMood-Analytics)
+
+An emotion-aware movie recommender built like an analytics project, not
 an ML demo.
+
 - Movie "mood" (valence/arousal) is derived from the real MovieLens tag
   genome, not guessed from genre
 - Match/lift recommendations are geometry over that space
@@ -55,23 +61,30 @@ an ML demo.
   shifts someone's mood
 - SQL-first analytics behind every chart in the dashboard
 
-Tech: Python, SQL, SQLite, Pandas, NumPy, Streamlit, Plotly
+**Tech:** Python, SQL, SQLite, Pandas, NumPy, Streamlit, Plotly
 
-**[SegmentIQ](https://github.com/jainatishee/SegmentIQ_Ecommerce-Sales-Dashboard)**
-— customer segmentation dashboard with a real ETL layer underneath.
+---
+
+### [SegmentIQ](https://github.com/jainatishee/SegmentIQ_Ecommerce-Sales-Dashboard)
+
+Customer segmentation dashboard with a real ETL layer underneath.
+
 - Bronze → Silver → Gold pipeline over SQLite (raw data staged, cleaned
   once, then aggregated via named SQL files)
 - RFM segmentation with a recommended action per segment
 - Cohort retention, CLV estimate, Pareto concentration chart
 - 10 pytest tests across the pipeline
 
-Tech: Python, SQL, SQLite, Pandas, Streamlit, Plotly, pytest
+**Tech:** Python, SQL, SQLite, Pandas, Streamlit, Plotly, pytest
 
-**Customer Engagement Report Dashboard** — Power BI dashboard on
-AdventureWorks sales data: revenue/profit, order volume, return rates,
-weekly trends, category performance.
+---
 
-Tech: Power BI, DAX, SQL
+### Customer Engagement Report Dashboard
+
+Power BI dashboard on AdventureWorks sales data: revenue/profit, order
+volume, return rates, weekly trends, category performance.
+
+**Tech:** Power BI, DAX, SQL
 
 ---
 
