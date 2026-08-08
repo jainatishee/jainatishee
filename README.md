@@ -67,15 +67,18 @@ an ML demo.
 
 ### [SegmentIQ](https://github.com/jainatishee/SegmentIQ_Ecommerce-Sales-Dashboard)
 
-Customer segmentation dashboard with a real ETL layer underneath.
+Customer segmentation dashboard with a real ETL layer underneath — and CSV
+upload for any transaction dataset, not just the built-in demo.
 
 - Bronze → Silver → Gold pipeline over SQLite (raw data staged, cleaned
-  once, then aggregated via named SQL files)
-- RFM segmentation with a recommended action per segment
-- Cohort retention, CLV estimate, Pareto concentration chart
-- 10 pytest tests across the pipeline
+  once, then aggregated into RFM/monthly/cohort tables)
+- RFM segmentation into 5 lifecycle segments, each with a recommended action
+- Cohort retention analysis, a leakage-aware churn prediction model
+  (logistic regression), and Pareto revenue concentration
+- Maps any uploaded transaction CSV to the same pipeline via dynamic
+  column selection
 
-**Tech:** Python, SQL, SQLite, Pandas, Streamlit, Plotly, pytest
+**Tech:** Python, SQL, SQLite, Pandas, NumPy, scikit-learn, Streamlit, Plotly
 
 ---
 
